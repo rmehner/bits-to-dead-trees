@@ -52,6 +52,6 @@
     "prettier": "^3.10.1",
     "typescript": "^7.0.2",
     "typescript-json-schema": "^0.68.0",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   }
 }
