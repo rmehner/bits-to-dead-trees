@@ -1,5 +1,11 @@
 # bits-to-dead-trees
 
+## 2.36.2
+
+### Patch Changes
+
+- [#782](https://github.com/rmehner/bits-to-dead-trees/pull/782) [`85b2277`](https://github.com/rmehner/bits-to-dead-trees/commit/85b2277b026b91424b831db57e7d400102c21506) Thanks [@depfu](https://github.com/apps/depfu)! - Update to Playwright 1.65.2
+
 ## 2.36.1
 
 ### Patch Changes
