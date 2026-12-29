@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/playwright:v1.65.2
+FROM mcr.microsoft.com/playwright:v1.66.1
 
 ENV NODE_ENV=production
 ENV PORT=8000
