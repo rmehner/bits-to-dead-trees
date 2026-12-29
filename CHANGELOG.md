@@ -1,5 +1,11 @@
 # bits-to-dead-trees
 
+## 2.37.0
+
+### Minor Changes
+
+- [`acb387f`](https://github.com/rmehner/bits-to-dead-trees/commit/acb387f19e4ea6769f9467ca592d5c8e2ce3ad07) Thanks [@rmehner](https://github.com/rmehner)! - Upgrade to Playwright 1.66.1
+
 ## 2.36.2
 
 ### Patch Changes
